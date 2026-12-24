@@ -20,7 +20,7 @@
 
 **伦敦中国艺术国际展览会（1935–1936）数字复原**　根据展览期间拍摄的照片，复原伦敦伯灵顿府的展厅。这里展示四个视点的复原图。项目仍在进行中，2026 年 12 月。
 
-[Origins](#origins-项目缘起) · [Project overview](#project-overview-项目概述) · [Exhibition and sources](#the-exhibition-and-its-sources-展览与史料) · [Research approach and methodology](#research-approach-and-methodology-研究方法与实验条件) · [Gallery IV](#gallery-iv-第四厅) · [Central Hall](#central-hall-中央厅) · [Lecture Room](#lecture-room-讲堂) · [Gallery V](#gallery-v-第五厅) · [Gallery VI](#gallery-vi-第六厅) · [Work in Progress](#work-in-progress-制作记录) · [Progress and limitations](#progress-limitations-and-future-work-进展局限与后续研究)
+[Origins](#origins-项目缘起) · [Project overview](#project-overview-项目概述) · [Exhibition and sources](#the-exhibition-and-its-sources-展览与史料) · [Research approach and methodology](#research-approach-and-methodology-研究方法与实验条件) · [The Galleries](#the-galleries-各展厅) · [Gallery IV](#gallery-iv-第四厅) · [Central Hall](#central-hall-中央厅) · [Lecture Room](#lecture-room-讲堂) · [Gallery V](#gallery-v-第五厅) · [Gallery VI](#gallery-vi-第六厅) · [Work in Progress](#work-in-progress-制作记录) · [Progress and limitations](#progress-limitations-and-future-work-进展局限与后续研究)
 
 ## Origins 项目缘起
 
@@ -204,6 +204,8 @@ During the search for the 1935 exhibits, I found several cases of published imag
 
 <sub>**No. 1014**, *A Snow Scene*. The London catalogue gives a height of 36.3 cm, the Chinese Government catalogue 136.3 cm, and the museum record 135.4 cm. The first digit was probably omitted.　雪景山水，伦敦图录记高 36.3 厘米，中方图录记 136.3 厘米，台北故宫记 135.4 厘米，伦敦图录很可能漏印“1”。Left: London catalogue, 1935, p. 80. Centre: *Illustrated Catalogue of Chinese Government Exhibits*, vol. III, no. 3. Right: [National Palace Museum, Taipei, Guhua 000013](https://digitalarchive.npm.gov.tw/Collection/Detail/14720?dep=P), CC BY 4.0. Marks added by this project</sub>
 
+## The Galleries 各展厅
+
 Gallery IV, the Central Hall and the Lecture Room are shown in 1935 photographs, untextured models and rendered views. The views were rendered from 3D models using the photographs only for measurement and comparison. Gallery V is represented by one rendered view and one detail. Reconstruction of Gallery VI continues. Numbers refer to the London catalogue.
 
 第四厅、中央厅和讲堂各附 1935 年现场照片、未加材质的三维模型（灰模）及渲染图。复原图均由三维模型渲染生成，现场照片仅用于测量和比对。第五厅附一张渲染图和一张局部图。第六厅仍在复原中。展品编号沿用伦敦图录。
@@ -212,7 +214,7 @@ Object comparisons generally show, from left to right, an enlarged, unretouched 
 
 展品比对图通常由左至右依次为 1935 年现场照片局部（放大，未修图）、伦敦图录条目、现有图录图版及彩色图像。
 
-## Gallery IV 第四厅
+### Gallery IV 第四厅
 
 <sub>Title in the London catalogue (p. 61): **GALLERY IV / SUNG DYNASTY.**</sub>
 
@@ -244,7 +246,7 @@ Gallery IV displayed works of the Song dynasty (960–1279). Most of the paintin
 
 <sub>Installation photograph, 1935, annotated in 2026　1935 年现场照片，2026 年加注</sub>
 
-### Identifying the scrolls on the far wall 正面墙上挂轴的辨认
+#### Identifying the scrolls on the far wall 正面墙上挂轴的辨认
 
 The ten scrolls on the far wall hung in two rows of five. Comparison of the more legible paintings with the London catalogue suggests that the numbers ran in vertical pairs from left to right, from no. 995 to no. 1004. This sequence helped identify the remaining scrolls. Nine were lent by the Chinese Government and could also be checked against the Chinese catalogue and images published by the National Palace Museum, Taipei.
 
@@ -266,7 +268,7 @@ The central scroll in the lower row (no. 1000) was lent by Kaichiro Nedzu of Tok
 
 下排正中的挂轴（第 1000 号）由东京的根津嘉一郎出借，未收入中方图录。遮去前景展品后，画中可见的楼阁轮廓与伦敦图录图版相符，支持了依据陈列次序作出的判断。尚未找到此画的彩色图像。
 
-### Identified paintings 已辨认的绘画
+#### Identified paintings 已辨认的绘画
 
 <img src="images/row-947.jpg" alt="No. 947: detail of the 1935 photograph, catalogue entry, and the object in colour">
 
@@ -306,7 +308,7 @@ The central scroll in the lower row (no. 1000) was lent by Kaichiro Nedzu of Tok
 
 The present location of no. 970 is unconfirmed.　第 970 号的现藏地尚待确认。
 
-## Central Hall 中央厅
+### Central Hall 中央厅
 
 <sub>Title in the London catalogue (Contents, p. xxii): **CENTRAL HALL.—ROYAL LOANS AND SCULPTURE.**</sub>
 
@@ -338,7 +340,7 @@ The Vestibule opened into the Central Hall. A colossal marble Buddha stood again
 
 <sub>Installation photograph, 1935, annotated in 2026　1935 年现场照片，2026 年加注</sub>
 
-### Numbered exhibits 展品编号表
+#### Numbered exhibits 展品编号表
 
 | Catalogue no. 展号 | London catalogue entry 伦敦图录条目 | Lender in 1935 借展方 | Present collection 现藏地 |
 |---|---|---|---|
@@ -347,13 +349,13 @@ The Vestibule opened into the Central Hall. A colossal marble Buddha stood again
 | 2348 | Ma Yüan. Quiet Angling by a River in Autumn. Painting in colour on paper (p. 201) | The Chinese Government | [National Palace Museum, Taipei, 故畫000112](https://digitalarchive.npm.gov.tw/Collection/Detail/13962?dep=P) |
 | 2360 | Colossal standing figure of Amitābha Buddha; marble. With inscribed lotus base (p. 202) | C. T. Loo, New York | British Museum, London, 1938,0715.1 |
 
-### Painting lent by the Chinese Government 中国政府借展的绘画
+#### Painting lent by the Chinese Government 中国政府借展的绘画
 
 <img src="images/row-2348.jpg" alt="No. 2348: detail of the 1935 photograph, catalogue entry, and the object in colour">
 
 <sub>**2348** Quiet Angling by a River in Autumn (p. 201). [National Palace Museum, Taipei, Guhua 000112](https://digitalarchive.npm.gov.tw/Collection/Detail/13962?dep=P), CC BY 4.0</sub>
 
-## Lecture Room 讲堂
+### Lecture Room 讲堂
 
 <sub>Title in the London catalogue (Contents, p. xxii): **LECTURE ROOM.—BUDDHIST SCULPTURE AND PAINTINGS, T‘ANG POTTERY.**</sub>
 
@@ -381,7 +383,7 @@ The Lecture Room displayed Buddhist sculpture and paintings alongside Tang potte
 </td>
 </tr></table>
 
-### Buddhist paintings from the Musée Guimet 吉美博物馆借展的佛教绘画
+#### Buddhist paintings from the Musée Guimet 吉美博物馆借展的佛教绘画
 
 <sub>From left to right, photograph detail, catalogue entry and colour image.　由左至右为现场照片局部、图录条目及彩色图像。</sub>
 
@@ -397,7 +399,7 @@ The London catalogue records both paintings (nos. 2439 and 2405) as loans from t
 
 据伦敦图录记载，第 2439 号和第 2405 号均由巴黎吉美博物馆出借。国际敦煌项目网站收录了两幅画的彩色图像。现场照片中，玻璃上映出的穹顶遮住了第 2439 号的大部分画面。
 
-## Gallery V 第五厅
+### Gallery V 第五厅
 
 <sub>Title in the London catalogue (p. 83): **GALLERY V / SUNG DYNASTY.**</sub>
 
@@ -413,7 +415,7 @@ Gallery V displayed works of the Song dynasty. A long display case held *A Myria
 
 <sub>Opening section of the handscroll. The viewpoint was chosen for this project, and the glass of the case is omitted to show the painting clearly. Work in progress　手卷卷首。视点由本项目选定，为看清画面去掉了展柜玻璃，制作中</sub>
 
-## Gallery VI 第六厅
+### Gallery VI 第六厅
 
 <sub>Title in the London catalogue (p. 93): **GALLERY VI / SUNG DYNASTY.**</sub>
 
@@ -421,7 +423,7 @@ Gallery VI displayed works of the Song dynasty. The limited tonal range of the p
 
 第六厅陈列宋代作品。现场照片的明暗层次有限，部分绘画难以辨认。以下对照仅选用照片的局部，引自 *Orientations* 第 57 卷第 6 期（2026 年 11/12 月）第 99 页，列出第六厅展品的初步辨认结果，以及透过拱门可见的一幅邻厅绘画。
 
-### Paintings and ceramics 绘画与陶瓷器
+#### Paintings and ceramics 绘画与陶瓷器
 
 <img src="images/row-1164.jpg" alt="No. 1164: detail of the 1935 photograph, catalogue entry, and the object in colour">
 
@@ -459,7 +461,7 @@ Gallery VI displayed works of the Song dynasty. The limited tonal range of the p
 
 <sub>**1291** Vase (p‘ing) (p. 105). [National Palace Museum, Taipei, Guci 017773](https://digitalarchive.npm.gov.tw/Collection/Detail/26111?dep=U), CC BY 4.0</sub>
 
-### Identification of ceramics in a display case 展柜内陶瓷器的辨认
+#### Identification of ceramics in a display case 展柜内陶瓷器的辨认
 
 <img src="images/gallery-vi-case-key.jpg" alt="Detail of the 1935 photograph of Gallery VI: one case, with catalogue numbers added">
 
@@ -503,7 +505,7 @@ Gallery VI displayed works of the Song dynasty. The limited tonal range of the p
 
 ## Work in Progress 制作记录
 
-**1. Architectural reconstruction 建筑复原**
+### 1. Architectural reconstruction 建筑复原
 
 <img src="images/process-1-alignment.jpg" alt="Two overlays on the 1935 photograph 旧照上的两张叠图">
 
@@ -511,7 +513,7 @@ Gallery VI displayed works of the Song dynasty. The limited tonal range of the p
 
 <sub>中央厅，2026 年 12 月。初版及修订版模型分别与 1935 年原照叠合。</sub>
 
-**2. Digital sculpting 数字雕刻**
+### 2. Digital sculpting 数字雕刻
 
 <img src="images/process-2-buddha.jpg" alt="Three stages of the Buddha model 大佛模型的三个阶段">
 
@@ -519,7 +521,7 @@ Gallery VI displayed works of the Song dynasty. The limited tonal range of the p
 
 <sub>阿弥陀佛像。Scan the World 发布的原始扫描模型、雕刻过程中的模型及修订版。</sub>
 
-**3. Lighting adjustments 光照调整**
+### 3. Lighting adjustments 光照调整
 
 <img src="images/process-3-light.jpg" alt="The Buddha in 1935, in an early render and now 大佛：1935 年旧照、早期渲染和现在">
 
@@ -527,7 +529,7 @@ Gallery VI displayed works of the Song dynasty. The limited tonal range of the p
 
 <sub>1935 年原照与两个阶段的布光效果。</sub>
 
-**4. Gallery IV in Blender 第四厅模型**
+### 4. Gallery IV in Blender 第四厅模型
 
 <img src="images/modelling-view.jpg" alt="The Gallery IV model open in Blender">
 
