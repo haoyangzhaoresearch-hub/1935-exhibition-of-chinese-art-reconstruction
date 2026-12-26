@@ -198,7 +198,7 @@ During the search for the 1935 exhibits, I found several cases of published imag
 
 <img src="images/reversed-2218.jpg" alt="No. 2218, porcelain dish: London catalogue plate and British Museum photograph, facing opposite ways">
 
-<sub>**No. 2218**, porcelain dish with a lady and two children, probably the dish now in the British Museum. If so, the catalogue plate is reversed.　粉彩仕女婴戏图盘，很可能即大英博物馆现藏的一件；若对应成立，则图录图版左右印反。Left: London catalogue, 1935, pl. 205. Right: [British Museum, London, PDF.861](https://www.britishmuseum.org/collection/object/A_PDF-861), © The Trustees of the British Museum, CC BY-NC-SA 4.0</sub>
+<sub>**No. 2218**, porcelain dish with a lady and two children, probably the dish now in the British Museum. The two images face opposite ways. The museum’s description places the peony in the lady’s left hand, which agrees with the catalogue plate; which image is reversed has not been established.　粉彩仕女婴戏图盘，很可能即大英博物馆现藏的一件。两图左右相反。馆方文字记仕女左手持牡丹，与图录图版一致；哪一幅印反尚未确定。Left: London catalogue, 1935, pl. 205. Right: [British Museum, London, PDF.861](https://www.britishmuseum.org/collection/object/A_PDF-861), © The Trustees of the British Museum, CC BY-NC-SA 4.0</sub>
 
 <img src="images/misprint-1014.jpg" alt="No. 1014, A Snow Scene: London catalogue entry, Chinese Government catalogue entry, and the painting">
 
